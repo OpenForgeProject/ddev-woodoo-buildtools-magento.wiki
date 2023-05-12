@@ -1,1 +1,1 @@
-Woodoo Buildtools | Feel free to [CONTRIBUTING.md](https://github.com/dermatz/ddev-woodoo-buildtools-magento/blob/main/CONTRIBUTING.md)
+Woodoo Buildtools | Feel free to [CONTRIBUTE](https://github.com/dermatz/ddev-woodoo-buildtools-magento/blob/main/CONTRIBUTING.md)
